@@ -1,0 +1,32 @@
+{
+  "id": "santuario_obelisco", "name": "Santuario dell'Obelisco", "subtitle": "Rovine Antiche",
+  "width": 1160, "height": 860, "tileSize": 64, "theme": "sanctuary", "ambientParticles": "fireflies",
+  "spawn": { "x": 580, "y": 760 },
+  "paths": [
+    { "x": 520, "y": 140, "w": 120, "h": 720, "color": "#c9c4be" },
+    { "x": 300, "y": 150, "w": 560, "h": 340, "shape": "circle", "color": "#d4d0d8" },
+    { "x": 390, "y": 490, "w": 380, "h": 190, "shape": "circle", "color": "#c7cad1" }
+  ],
+  "props": [
+    { "type": "obelisk", "x": 580, "y": 215, "solid": true },
+    { "type": "ruin_pillar", "x": 360, "y": 230, "solid": true },
+    { "type": "ruin_pillar", "x": 800, "y": 230, "solid": true },
+    { "type": "ruin_pillar", "x": 360, "y": 440, "solid": true },
+    { "type": "ruin_pillar", "x": 800, "y": 440, "solid": true },
+    { "type": "tree", "x": 115, "y": 145, "scale": 1.2, "solid": true },
+    { "type": "tree", "x": 1045, "y": 145, "scale": 1.2, "solid": true },
+    { "type": "tree", "x": 105, "y": 650, "scale": 1.15, "solid": true },
+    { "type": "tree", "x": 1055, "y": 650, "scale": 1.15, "solid": true },
+    { "type": "bush", "x": 235, "y": 545, "scale": 1.0 },
+    { "type": "bush", "x": 925, "y": 545, "scale": 1.0 },
+    { "type": "signpost", "x": 665, "y": 745, "text": "↓ Avamposto" }
+  ],
+  "portals": [
+    { "id": "to_avamposto_from_santuario", "x": 580, "y": 818, "w": 176, "h": 44, "targetMap": "avamposto", "targetX": 520, "targetY": 135, "label": "Avamposto Custodi" }
+  ],
+  "npcs": [],
+  "wildSpirits": [
+    { "id": "santuario_golem_1", "species": "golem_quarzo", "x": 580, "y": 565, "patrolRadius": 45 },
+    { "id": "boss_cervo_1", "species": "cervo_cristallo", "x": 580, "y": 325, "patrolRadius": 35, "preDialogue": "boss_intro" }
+  ]
+}
