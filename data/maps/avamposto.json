@@ -1,0 +1,33 @@
+{
+  "id": "avamposto", "name": "Avamposto dei Custodi", "subtitle": "Rifugio dello Stilo",
+  "width": 1040, "height": 760, "tileSize": 64, "theme": "outpost", "ambientParticles": "pollen",
+  "spawn": { "x": 520, "y": 660 },
+  "paths": [
+    { "x": 460, "y": 0, "w": 120, "h": 760, "color": "#d5c7a8" },
+    { "x": 200, "y": 330, "w": 640, "h": 110, "color": "#d5c7a8" },
+    { "x": 360, "y": 240, "w": 320, "h": 280, "shape": "circle", "color": "#e2d9c2" }
+  ],
+  "props": [
+    { "type": "house", "x": 240, "y": 270, "w": 190, "h": 132, "roof": "#496a81", "wall": "#efe7d6", "solid": true },
+    { "type": "fountain", "x": 520, "y": 380, "r": 50, "solid": true },
+    { "type": "tree", "x": 95, "y": 130, "scale": 1.1, "solid": true },
+    { "type": "tree", "x": 935, "y": 130, "scale": 1.15, "solid": true },
+    { "type": "tree", "x": 95, "y": 595, "scale": 1.1, "solid": true },
+    { "type": "tree", "x": 935, "y": 585, "scale": 1.1, "solid": true },
+    { "type": "ruin_pillar", "x": 405, "y": 150, "solid": true },
+    { "type": "ruin_pillar", "x": 635, "y": 150, "solid": true },
+    { "type": "bush", "x": 760, "y": 265, "scale": 1.0 },
+    { "type": "flowers", "x": 335, "y": 510 },
+    { "type": "flowers", "x": 720, "y": 500 },
+    { "type": "signpost", "x": 615, "y": 640, "text": "↓ Bosco" },
+    { "type": "signpost", "x": 615, "y": 120, "text": "↑ Santuario" }
+  ],
+  "portals": [
+    { "id": "to_bosco_from_avamposto", "x": 520, "y": 718, "w": 168, "h": 44, "targetMap": "bosco_sussurrante", "targetX": 680, "targetY": 135, "label": "Bosco Sussurrante" },
+    { "id": "to_santuario", "x": 520, "y": 58, "w": 188, "h": 44, "targetMap": "santuario_obelisco", "targetX": 580, "targetY": 760, "label": "Santuario Obelisco" }
+  ],
+  "npcs": [
+    { "id": "fabbro_runico", "name": "Kael", "role": "Custode dello Stilo", "portrait": "lyra", "x": 715, "y": 395, "action": "upgrade_stilo", "dialogueId": "avamposto_kael" }
+  ],
+  "wildSpirits": []
+}
