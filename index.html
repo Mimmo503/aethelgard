@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Aethelgard — Il Primo Sigillo</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="game-root">
+    <canvas id="game-canvas"></canvas>
+    <div id="fade-overlay"></div>
+    <div id="world-hud" class="hidden">
+      <div class="zone-badge">
+        <div id="zone-name">Villaggio di Brezzaverde</div>
+        <div id="zone-subtitle">Piazza della Fontana</div>
+      </div>
+      <div class="hud-actions">
+        <button id="btn-audio" class="icon-btn" title="Audio" aria-label="Attiva o disattiva audio">🔊</button>
+        <button id="btn-reset" class="icon-btn" title="Ricomincia da capo" aria-label="Ricomincia da capo">↺</button>
+      </div>
+      <div id="party-strip"></div>
+    </div>
+    <div id="capture-hud" class="hidden">
+      <div class="capture-top">
+        <div class="capture-info">
+          <div id="cap-name">Muschietto</div>
+          <span id="cap-element" class="pill">Erba</span>
+        </div>
+        <div class="stilo-box">
+          <div class="bar-label">Stilo <span id="cap-hp-text">100/100</span></div>
+          <div class="bar-track"><div id="cap-hp-fill" class="bar-fill hp"></div></div>
+        </div>
+      </div>
+      <div class="accord-box">
+        <div class="bar-label">Accordo <span id="cap-loops-text">0 / 4 giri</span></div>
+        <div class="bar-track accord"><div id="cap-loops-fill" class="bar-fill gold"></div></div>
+      </div>
+      <div class="capture-bottom">
+        <button id="btn-scintilla" class="scintilla-btn hidden" type="button">
+          <span class="scintilla-icon">🔥</span>
+          <span class="scintilla-text">
+            <strong>Scintilla</strong>
+            <small id="scintilla-sub">Stordisce 2s</small>
+          </span>
+        </button>
+      </div>
+    </div>
+    <div id="toast" class="hidden"></div>
+    <div id="dialogue-overlay" class="hidden">
+      <div class="dialogue-box">
+        <canvas id="dialogue-portrait" width="96" height="96"></canvas>
+        <div class="dialogue-content">
+          <div class="dialogue-header">
+            <span id="dialogue-name"></span>
+            <span id="dialogue-role" class="role-badge"></span>
+          </div>
+          <p id="dialogue-text"></p>
+          <button id="dialogue-next" type="button">Avanti ▾</button>
+        </div>
+      </div>
+    </div>
+    <div id="title-screen">
+      <div class="title-card">
+        <div class="title-emblem">✦</div>
+        <h1>Aethelgard</h1>
+        <p class="tagline">Il Primo Sigillo</p>
+        <p class="desc">Traccia cerchi dorati col dito, stringi amicizia con gli spiriti antichi ed esplora il Bosco Sussurrante.</p>
+        <div class="title-buttons">
+          <button id="btn-play" class="primary-btn" type="button">Inizia Avventura</button>
+          <button id="btn-continue" class="secondary-btn hidden" type="button">Continua</button>
+        </div>
+        <p class="controls-hint">Mobile: tocca o trascina · PC: WASD / Frecce o mouse</p>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
