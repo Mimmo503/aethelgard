@@ -1,0 +1,50 @@
+{
+  "id": "bosco_sussurrante", "name": "Bosco Sussurrante", "subtitle": "Sentieri Ramificati",
+  "width": 1360, "height": 960, "tileSize": 64, "theme": "forest", "ambientParticles": "fireflies",
+  "spawn": { "x": 680, "y": 860 },
+  "paths": [
+    { "x": 620, "y": 460, "w": 120, "h": 500, "color": "#c9b389" },
+    { "x": 180, "y": 450, "w": 1000, "h": 110, "color": "#c9b389" },
+    { "x": 620, "y": 140, "w": 120, "h": 340, "color": "#c9b389" },
+    { "x": 200, "y": 410, "w": 220, "h": 185, "shape": "circle", "color": "#b7c98f" },
+    { "x": 960, "y": 405, "w": 230, "h": 190, "shape": "circle", "color": "#d4bc96" },
+    { "x": 570, "y": 120, "w": 220, "h": 170, "shape": "circle", "color": "#cfd8b8" }
+  ],
+  "props": [
+    { "type": "tree", "x": 90, "y": 110, "scale": 1.25, "solid": true },
+    { "type": "tree", "x": 255, "y": 95, "scale": 1.15, "solid": true },
+    { "type": "tree", "x": 420, "y": 140, "scale": 1.1, "solid": true },
+    { "type": "tree", "x": 930, "y": 140, "scale": 1.15, "solid": true },
+    { "type": "tree", "x": 1095, "y": 115, "scale": 1.2, "solid": true },
+    { "type": "tree", "x": 1260, "y": 135, "scale": 1.25, "solid": true },
+    { "type": "tree", "x": 85, "y": 310, "scale": 1.15, "solid": true },
+    { "type": "tree", "x": 1265, "y": 300, "scale": 1.15, "solid": true },
+    { "type": "tree", "x": 90, "y": 680, "scale": 1.2, "solid": true },
+    { "type": "tree", "x": 270, "y": 765, "scale": 1.15, "solid": true },
+    { "type": "tree", "x": 450, "y": 740, "scale": 1.05, "solid": true },
+    { "type": "tree", "x": 905, "y": 745, "scale": 1.1, "solid": true },
+    { "type": "tree", "x": 1090, "y": 775, "scale": 1.2, "solid": true },
+    { "type": "tree", "x": 1255, "y": 690, "scale": 1.15, "solid": true },
+    { "type": "bush", "x": 325, "y": 295, "scale": 1.0 },
+    { "type": "bush", "x": 985, "y": 300, "scale": 1.0 },
+    { "type": "bush", "x": 510, "y": 630, "scale": 0.9 },
+    { "type": "bush", "x": 840, "y": 635, "scale": 0.95 },
+    { "type": "flowers", "x": 225, "y": 545 },
+    { "type": "flowers", "x": 380, "y": 435 },
+    { "type": "flowers", "x": 1015, "y": 575 },
+    { "type": "signpost", "x": 770, "y": 830, "text": "↓ Brezzaverde" },
+    { "type": "signpost", "x": 765, "y": 185, "text": "↑ Avamposto" }
+  ],
+  "obstacles": [
+    { "id": "rovi_nord", "type": "brambles", "x": 680, "y": 345, "w": 128, "h": 54, "requiredAbility": "Taglio", "requiredSpirit": "muschietto", "dialogueLocked": "rovi_bloccati", "dialogueCleared": "rovi_tagliati" }
+  ],
+  "portals": [
+    { "id": "to_villaggio", "x": 680, "y": 918, "w": 148, "h": 44, "targetMap": "villaggio_piazza", "targetX": 660, "targetY": 132, "label": "Brezzaverde" },
+    { "id": "to_avamposto", "x": 680, "y": 64, "w": 176, "h": 44, "targetMap": "avamposto", "targetX": 520, "targetY": 670, "label": "Avamposto Custodi" }
+  ],
+  "npcs": [],
+  "wildSpirits": [
+    { "id": "bosco_muschietto_1", "species": "muschietto", "x": 295, "y": 500, "patrolRadius": 45 },
+    { "id": "bosco_fiammetto_1", "species": "fiammetto", "x": 1075, "y": 500, "patrolRadius": 58 }
+  ]
+}
