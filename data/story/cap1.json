@@ -1,0 +1,36 @@
+{
+  "chapter": 1, "title": "Il Primo Sigillo",
+  "sequences": {
+    "intro_bulle": [
+      { "speaker": "Vexa", "role": "Apprendista Arrogante", "portrait": "bulla_1", "side": "right", "text": "Guardate chi è venuto in piazza... il ragazzo senza uno Stilo. Ti sei perso andando al pozzo?" },
+      { "speaker": "Mila", "role": "Compagna di Vexa", "portrait": "bulla_2", "side": "right", "text": "Dai, vediamo se sai almeno schivare! Ho appena disturbato un Muschietto vicino alle siepi." },
+      { "speaker": "Tu", "role": "Allievo di Brezzaverde", "portrait": "hero", "side": "left", "text": "Aspettate, è spaventato! Se lo spingete qui si ferirà — e io non ho neanche un sigillo!" },
+      { "speaker": "Vexa", "role": "Apprendista Arrogante", "portrait": "bulla_1", "side": "right", "text": "Forza, piccola palla di muschio! Fallo correre fuori dal villaggio!" }
+    ],
+    "arrivo_lyra": [
+      { "speaker": "Lyra", "role": "Tessitrice di Sigilli", "portrait": "lyra", "voice": "lyra_1", "side": "right", "text": "Fermi tutti. Vexa, Mila… usare uno spirito selvatico spaventato per fare i bulletti è patetico." },
+      { "speaker": "Vexa", "role": "Apprendista Arrogante", "portrait": "bulla_1", "side": "left", "text": "L-Lyra?! Noi stavamo solo… cioè, stavamo esercitandoci! Andiamocene, Mila!" },
+      { "speaker": "Lyra", "role": "Tessitrice di Sigilli", "portrait": "lyra", "voice": "lyra_2", "side": "right", "text": "Stai bene? Prendi il mio Stilo Runico di riserva: è il momento perfetto per imparare a calmare uno spirito." },
+      { "speaker": "Tu", "role": "Allievo di Brezzaverde", "portrait": "hero", "side": "left", "text": "Sì, grazie… ma quel Muschietto sta ancora tremando. Cosa devo fare?" },
+      { "speaker": "Lyra", "role": "Tessitrice di Sigilli", "portrait": "lyra", "voice": "lyra_3", "side": "right", "text": "Trascina il dito attorno allo spirito per tracciare cerchi dorati. Non far toccare la linea finché il sigillo non si chiude!" }
+    ],
+    "post_tutorial": [
+      { "speaker": "Lyra", "role": "Tessitrice di Sigilli", "portrait": "lyra", "side": "right", "text": "Incredibile… per essere la tua prima volta hai chiuso il sigillo con un ritmo pulitissimo! Il Muschietto si è già calmato." },
+      { "speaker": "Scintilla", "role": "Volpe di Brace", "portrait": "scintilla", "side": "right", "text": "Yip! Yip!" },
+      { "speaker": "Lyra", "role": "Tessitrice di Sigilli", "portrait": "lyra", "side": "right", "text": "Guarda chi è uscita dalla fontana: è Scintilla! Sembra che abbia scelto te. In cattura può stordire gli spiriti per 2 secondi." },
+      { "speaker": "Lyra", "role": "Tessitrice di Sigilli", "portrait": "lyra", "side": "right", "text": "Ecco la tua prima missione: attraversa il Bosco Sussurrante, fai tappa all'Avamposto dei Custodi e raggiungi il Santuario dell'Obelisco per placare il Cervo di Cristallo Corrotto!" }
+    ],
+    "lyra_dopo_tutorial": [ { "speaker": "Lyra", "role": "Tessitrice di Sigilli", "portrait": "lyra", "side": "right", "text": "Nel Bosco Sussurrante stringi amicizia con Muschietto per tagliare i rovi. Oltre c'è l'Avamposto dove potenziare lo Stilo!" } ],
+    "orion_villaggio": [ { "speaker": "Orion", "role": "Anziano del Villaggio", "portrait": "hero", "side": "left", "text": "Non serve essere un prescelto per diventare un buon Custode. Ascolta gli spiriti e il sigillo si chiuderà da solo." } ],
+    "blocco_bosco": [ { "speaker": "Lyra", "role": "Tessitrice di Sigilli", "portrait": "lyra", "side": "right", "text": "Prima calma il Muschietto in piazza, poi potrai entrare nel Bosco Sussurrante." } ],
+    "rovi_bloccati": [ { "speaker": "Tu", "role": "Allievo di Brezzaverde", "portrait": "hero", "side": "left", "text": "Questi rovi bloccano il sentiero verso l'Avamposto… mi serve un Muschietto per usare Taglio!" } ],
+    "rovi_tagliati": [ { "speaker": "Muschietto", "role": "Spirito d'Erba", "portrait": "muschietto", "side": "right", "text": "Muu-shii! *recide i rovi aprendo la strada verso l'Avamposto dei Custodi*" } ],
+    "avamposto_kael": [ { "speaker": "Kael", "role": "Custode dello Stilo", "portrait": "lyra", "side": "right", "text": "Benvenuto all'Avamposto! Ho ricaricato il tuo Stilo Runico. Con 2 Frammenti posso potenziare resistenza e lunghezza della scia!" } ],
+    "boss_intro": [ { "speaker": "Tu", "role": "Allievo di Brezzaverde", "portrait": "hero", "side": "left", "text": "L'Obelisco pulsa di energia viola… quello è il Cervo di Cristallo Corrotto! Scintilla, stammi vicino!" } ],
+    "cap1_finale": [
+      { "speaker": "Scintilla", "role": "Volpe di Brace", "portrait": "scintilla", "side": "right", "text": "Yip! Yip!" },
+      { "speaker": "Lyra", "role": "Tessitrice di Sigilli", "portrait": "lyra", "side": "right", "text": "Ce l'hai fatta davvero… la luce dell'Obelisco sta tornando pura! Per essere un ragazzo qualunque di Brezzaverde, sei stato straordinario." },
+      { "speaker": "Tu", "role": "Allievo di Brezzaverde", "portrait": "hero", "side": "left", "text": "Non ce l'avrei mai fatta senza di te e Scintilla. E questa è solo l'inizio di Aethelgard." }
+    ]
+  }
+}
