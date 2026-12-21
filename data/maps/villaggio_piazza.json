@@ -1,0 +1,44 @@
+{
+  "id": "villaggio_piazza", "name": "Villaggio di Brezzaverde", "subtitle": "Piazza della Fontana",
+  "width": 1320, "height": 900, "tileSize": 64, "theme": "village", "ambientParticles": "pollen",
+  "spawn": { "x": 660, "y": 570 },
+  "paths": [
+    { "x": 600, "y": 0, "w": 120, "h": 900, "color": "#d9c6a3" },
+    { "x": 160, "y": 450, "w": 1000, "h": 104, "color": "#d9c6a3" },
+    { "x": 500, "y": 350, "w": 320, "h": 310, "shape": "circle", "color": "#e5dcc5" }
+  ],
+  "props": [
+    { "type": "fountain", "x": 660, "y": 505, "r": 56, "solid": true },
+    { "type": "house", "x": 210, "y": 230, "w": 195, "h": 138, "roof": "#c4654a", "wall": "#efe3cc", "solid": true },
+    { "type": "house", "x": 1040, "y": 225, "w": 200, "h": 140, "roof": "#4f7c8a", "wall": "#ece0c9", "solid": true },
+    { "type": "house", "x": 195, "y": 655, "w": 180, "h": 128, "roof": "#b87a3d", "wall": "#f0e5d1", "solid": true },
+    { "type": "house", "x": 1080, "y": 665, "w": 185, "h": 128, "roof": "#5c7a52", "wall": "#efe5d2", "solid": true },
+    { "type": "tree", "x": 90, "y": 110, "scale": 1.15, "solid": true },
+    { "type": "tree", "x": 450, "y": 120, "scale": 1.0, "solid": true },
+    { "type": "tree", "x": 850, "y": 115, "scale": 1.05, "solid": true },
+    { "type": "tree", "x": 1215, "y": 145, "scale": 1.15, "solid": true },
+    { "type": "tree", "x": 90, "y": 510, "scale": 0.95, "solid": true },
+    { "type": "tree", "x": 1225, "y": 495, "scale": 1.0, "solid": true },
+    { "type": "tree", "x": 430, "y": 775, "scale": 1.0, "solid": true },
+    { "type": "tree", "x": 885, "y": 785, "scale": 1.05, "solid": true },
+    { "type": "bush", "x": 480, "y": 265, "scale": 0.9 },
+    { "type": "bush", "x": 815, "y": 260, "scale": 0.95 },
+    { "type": "bush", "x": 405, "y": 660, "scale": 0.85 },
+    { "type": "bush", "x": 910, "y": 635, "scale": 1.0 },
+    { "type": "flowers", "x": 545, "y": 685 },
+    { "type": "flowers", "x": 765, "y": 690 },
+    { "type": "flowers", "x": 325, "y": 405 },
+    { "type": "flowers", "x": 985, "y": 410 },
+    { "type": "signpost", "x": 755, "y": 135, "text": "↑ Bosco Sussurrante" },
+    { "type": "fence", "x": 495, "y": 68, "w": 68, "solid": true },
+    { "type": "fence", "x": 825, "y": 68, "w": 68, "solid": true }
+  ],
+  "portals": [
+    { "id": "to_bosco", "x": 660, "y": 58, "w": 168, "h": 44, "targetMap": "bosco_sussurrante", "targetX": 680, "targetY": 860, "label": "Bosco Sussurrante", "requiresFlag": "tutorial_completato", "lockedDialogue": "blocco_bosco" }
+  ],
+  "npcs": [
+    { "id": "lyra", "name": "Lyra", "role": "Tessitrice di Sigilli", "portrait": "lyra", "x": 795, "y": 545, "showAfterFlag": "tutorial_completato", "dialogueId": "lyra_dopo_tutorial" },
+    { "id": "anziano_orion", "name": "Orion", "role": "Anziano del Villaggio", "portrait": "hero", "x": 470, "y": 495, "showAfterFlag": "tutorial_completato", "dialogueId": "orion_villaggio" }
+  ],
+  "wildSpirits": []
+}
